@@ -1,5 +1,11 @@
 
-# MindScout
+
+<p align="center">
+  <img src="assets/mindscout-logo.png" alt="MindScout Logo" width="200">
+</p>
+
+<h1 align="center">MindScout</h1>
+
 
 ### Intelligent AI-powered Search & Research Agent
 
